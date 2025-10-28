@@ -1,0 +1,24 @@
+.box{
+    width: 400px ;
+    height: 400px;
+    background-color: aqua;
+    border: 1px solid red;
+    margin: 0 auto;
+    padding: 50px 100px 150px 70px;
+}
+
+.box2{
+    width: 350px;
+    height: 350px;
+    background-color: yellow;
+    padding: 50px 50px 100px 50px ;
+
+}
+
+
+.box3{
+    width: 250px;
+    height: 50px;
+    background-color: red;
+
+}
